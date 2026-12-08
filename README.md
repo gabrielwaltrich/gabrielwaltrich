@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00f5d4&height=240&section=header&text=DevOps%20%7C%20SRE%20%7C%20Cloud&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Automa%C3%A7%C3%A3o%20%E2%80%A2%20Infra%20como%20C%C3%B3digo%20%E2%80%A2%20Observabilidade%20%E2%80%A2%20Dados%20em%20tempo%20real&descAlignY=58&descSize=18&animation=fadeIn" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=00F5D4&center=true&vCenter=true&width=720&lines=%24+kubectl+get+pods+--all-namespaces;%24+terraform+plan+%26%26+terraform+apply;%24+git+push+%E2%86%92+Jenkins+%E2%86%92+ArgoCD+%E2%86%92+OKE;%24+alerta+no+Zabbix+%E2%86%92+Grafana+%E2%86%92+resolvido;%24+Kafka+%E2%86%92+ClickHouse+%E2%86%92+insights" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=00F5D4&center=true&vCenter=true&width=720&lines=%24+kubectl+get+pods+--all-namespaces;%24+terraform+plan+%26%26+terraform+apply;%24+git+push+%E2%86%92+CI+%E2%86%92+GitOps+%E2%86%92+deploy;%24+alerta+no+Zabbix+%E2%86%92+Grafana+%E2%86%92+resolvido;%24+Kafka+%E2%86%92+ClickHouse+%E2%86%92+insights" alt="typing" />
 </a>
 
 <br/>
@@ -21,11 +21,11 @@
 
 ```yaml
 nome: Gabriel Waltrich
-funcao: DevOps / Infraestrutura @ Creare Sistemas
+funcao: DevOps / Infraestrutura / SRE
 missao: Automatizar tudo que for repetitivo e observar tudo que for crítico
 foco_atual:
   - Pipelines CI/CD e GitOps
-  - Kubernetes em produção (OKE)
+  - Kubernetes em produção
   - Infraestrutura como Código (Terraform / Ansible)
   - Observabilidade e plantão (Zabbix / Grafana / Prometheus)
   - Datalake e CDC em tempo real (Kafka → ClickHouse)
@@ -58,8 +58,6 @@ Venho expandindo minha carreira para **DevOps**, unindo **automação, IaC, obse
 ### ☁️ Cloud
 <p>
   <img src="https://img.shields.io/badge/Oracle_Cloud_(OCI)-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/OKE-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/OCI_Vault-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
@@ -100,7 +98,6 @@ Venho expandindo minha carreira para **DevOps**, unindo **automação, IaC, obse
 <p>
   <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white" />
   <img src="https://img.shields.io/badge/Vault_Secrets-FFEC6E?style=for-the-badge&logo=vault&logoColor=black" />
-  <img src="https://img.shields.io/badge/SFTPGo-0A84FF?style=for-the-badge&logo=files&logoColor=white" />
 </p>
 
 ### 💻 Linguagens & Runtimes
@@ -117,33 +114,32 @@ Venho expandindo minha carreira para **DevOps**, unindo **automação, IaC, obse
 
 ---
 
-## `> pipeline --flow`
+## `> ./capabilities --layers`
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#302b63','primaryTextColor':'#fff','primaryBorderColor':'#00f5d4','lineColor':'#00f5d4','secondaryColor':'#0f0c29','tertiaryColor':'#0f0c29'}}}%%
-flowchart LR
-    A[💻 Git Push] --> B[🏭 Jenkins<br/>Build & Test]
-    B --> C[🐳 Docker<br/>Image]
-    C --> D[📦 Manifest<br/>GitOps Repo]
-    D --> E[🐙 Argo CD<br/>Sync]
-    E --> F[☸️ Kubernetes<br/>OKE]
-    F --> G[📊 Zabbix · Prometheus<br/>Grafana]
-    G -. alerta / feedback .-> A
-    H[(🔐 OCI Vault<br/>+ ESO)] --> F
-    I[🏗️ Terraform<br/>Ansible] --> F
+```text
+┌─────────────────────────────────────────────────────────────┐
+│  ENTREGA      git ▸ CI ▸ imagem ▸ GitOps ▸ deploy           │
+├─────────────────────────────────────────────────────────────┤
+│  PLATAFORMA   Kubernetes · Helm · políticas · secrets       │
+├─────────────────────────────────────────────────────────────┤
+│  INFRA        Terraform · Ansible · Cloud (OCI / Azure)     │
+├─────────────────────────────────────────────────────────────┤
+│  DADOS        CDC ▸ Kafka ▸ ClickHouse · SQL / NoSQL        │
+├─────────────────────────────────────────────────────────────┤
+│  OBSERVA      métricas · logs · alertas · plantão           │
+└─────────────────────────────────────────────────────────────┘
 ```
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#302b63','primaryTextColor':'#fff','primaryBorderColor':'#7b42bc','lineColor':'#7b42bc'}}}%%
-flowchart LR
-    O[(Oracle)] --> K
-    P[(PostgreSQL)] --> K
-    M[(MySQL)] --> K
-    K{{Kafka Connect<br/>Debezium · JDBC}} --> T[[Apache Kafka]]
-    T --> C[(ClickHouse<br/>Datalake)]
-    C --> S[(Tiered Storage<br/>OCI Object Storage)]
-    C --> G[📈 Grafana]
-```
+<details>
+<summary><b>🧠 Princípios que guiam meu trabalho</b></summary>
+
+- **Tudo como código:** infra, pipelines, dashboards e alertas versionados.
+- **Mudança pequena e reversível** vence mudança grande e heroica.
+- **Se não é observável, não está em produção.**
+- **Segredo nunca no repositório**, sempre em cofre.
+- **Postmortem sem culpa:** o sistema falhou, não a pessoa.
+
+</details>
 
 ---
 
@@ -152,11 +148,11 @@ flowchart LR
 | Módulo | O que eu faço | Ferramentas |
 |:--|:--|:--|
 | 🔄 **Entrega contínua** | Esteiras padronizadas, deploy GitOps, Dockerfiles e `.env` por ambiente | Jenkins · Argo CD · Docker |
-| ☸️ **Plataforma** | Manifestos, troubleshooting de pods, políticas de cluster, secrets gerenciados | Kubernetes · Helm · Kyverno · ESO · OCI Vault |
+| ☸️ **Plataforma** | Manifestos, troubleshooting de pods, políticas de cluster, secrets gerenciados | Kubernetes · Helm · Kyverno · External Secrets |
 | 🏗️ **Infra como código** | Módulos e playbooks versionados, plan antes de apply | Terraform · Ansible · OCI |
 | 📊 **Observabilidade** | Templates, triggers, LLD, dashboards e plantão com escalonamento | Zabbix · Grafana · Prometheus |
 | 🌊 **Dados em tempo real** | CDC multi-banco, sinks, backfill, tiered storage | Kafka · Debezium · ClickHouse |
-| 🛡️ **Confiabilidade** | Gestão de mudança (GMUD), postmortem blameless, SLO/SLI | SRE · ClickUp |
+| 🛡️ **Confiabilidade** | Postmortem blameless, SLO/SLI, resposta a incidentes | SRE |
 
 ---
 
@@ -177,12 +173,15 @@ flowchart LR
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabrielwaltrich&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5d4&icon_color=7b42bc&text_color=c9d1d9" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielwaltrich&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5d4&text_color=c9d1d9" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielwaltrich&theme=tokyonight&hide_border=true&background=0f0c29&ring=00f5d4&fire=7b42bc&currStreakLabel=00f5d4" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=gabrielwaltrich&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabrielwaltrich/gabrielwaltrich/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabrielwaltrich/gabrielwaltrich/output/github-snake.svg" />
+  <img alt="contribuições" src="https://raw.githubusercontent.com/gabrielwaltrich/gabrielwaltrich/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
