@@ -58,6 +58,7 @@ Sou **júnior** e prefiro ser transparente: separei o que já uso no dia a dia d
   <img src="https://img.shields.io/badge/Git_/_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
 </p>
 
 ### 🟡 Praticando
@@ -69,6 +70,8 @@ Sou **júnior** e prefiro ser transparente: separei o que já uso no dia a dia d
   <img src="https://img.shields.io/badge/Oracle_Cloud_(OCI)-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
   <img src="https://img.shields.io/badge/Kafka_Connect_/_Debezium-FF6B35?style=for-the-badge&logo=debezium&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
   <img src="https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white" />
 </p>
 
@@ -77,22 +80,12 @@ Sou **júnior** e prefiro ser transparente: separei o que já uso no dia a dia d
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/Kyverno-FF6F00?style=for-the-badge&logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/External_Secrets-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" />
+  <img src="https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
-
-### 🗄️ Bancos de dados
-
-> Nível de conhecimento em escala de 1 a 5. Como DevOps, meu foco é operar, monitorar e entender o comportamento dos bancos, sem ser DBA.
-
-| Banco | Nível | Como eu uso |
-|:--|:--|:--|
-| <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> | ▰▰▰▰▱ &nbsp;`🟢 uso diário` | Consultas, acompanhamento de performance, leitura de planos de execução |
-| <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" /> | ▰▰▰▱▱ &nbsp;`🟢 uso diário` | Datalake, ingestão via Kafka, noções de modelagem e settings |
-| <img src="https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square&logo=oracle&logoColor=white" /> | ▰▰▱▱▱ &nbsp;`🟡 praticando` | Consultas, origem de dados para CDC |
-| <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> | ▰▰▱▱▱ &nbsp;`🟡 praticando` | Consultas e origem de dados para CDC |
-| <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> | ▰▱▱▱▱ &nbsp;`🔵 aprendendo` | Cache de aplicações, operação básica |
-| <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> | ▰▱▱▱▱ &nbsp;`🔵 aprendendo` | Conceitos e consultas simples |
-
-> 📚 A lista cresce junto comigo: o que está em 🔵 hoje deve subir de nível nos próximos meses.
 
 ---
 
