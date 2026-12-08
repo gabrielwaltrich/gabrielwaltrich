@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00f5d4&height=240&section=header&text=DevOps%20%7C%20SRE%20%7C%20Cloud&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Automa%C3%A7%C3%A3o%20%E2%80%A2%20Infra%20como%20C%C3%B3digo%20%E2%80%A2%20Observabilidade%20%E2%80%A2%20Dados%20em%20tempo%20real&descAlignY=58&descSize=18&animation=fadeIn" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:1e3c72,50:2a5298,100:7f53ac&height=250&section=header&text=Gabriel%20Waltrich&fontSize=50&fontColor=ffffff&desc=DevOps%20%E2%80%A2%20Cloud%20%E2%80%A2%20Automa%C3%A7%C3%A3o&descSize=20&descAlignY=68" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=00F5D4&center=true&vCenter=true&width=720&lines=%24+kubectl+get+pods+--all-namespaces;%24+terraform+plan+%26%26+terraform+apply;%24+git+push+%E2%86%92+CI+%E2%86%92+GitOps+%E2%86%92+deploy;%24+alerta+no+Zabbix+%E2%86%92+Grafana+%E2%86%92+resolvido;%24+Kafka+%E2%86%92+ClickHouse+%E2%86%92+insights" alt="typing" />
-</a>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=linux,bash,git,docker,kubernetes,terraform,ansible,jenkins,grafana,prometheus,kafka,azure,go,rust,py&theme=dark&perline=15" />
 
 <br/>
 
